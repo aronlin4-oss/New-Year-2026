@@ -1,0 +1,79 @@
+.MainText {
+	text-align: center;
+}
+
+.SubText {
+	text-align: center;
+	font-size: 16px;
+}
+
+
+#audioShape {
+    /* Create a shape, for example, a circle */
+
+    width: 150px;
+    height: 300px;
+    background: #ff0f0f;
+    background: linear-gradient(45deg, rgba(255, 15, 15, 1) 64%, rgba(235, 103, 38, 1) 83%, rgba(255, 188, 43, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: yellow;
+    font-weight: bold;
+    cursor: pointer; /* Changes cursor to a hand on hover */
+    text-align: center;
+    transition: width 1s, height 1s, background-color 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#audioShape:hover {
+	width: 200px;
+	height: 400px;
+    background-color: redOrange; 
+}
+
+#audioShape:active {
+    transform: scale(0.95); /* A slight shrink effect on click */
+}
+
+.CenterAlign {
+    display: flex;
+    justify-content: center; 
+    align-items: center
+}
+
+.triangle-up {
+  width: 200px;
+  height: 200px;
+  background: yellow;
+  clip-path: polygon(0% 0%, 0% 100%, 100% 100%);
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Ensures 100% works consistently */
+}
+
+body {
+    /* Set height to 100vh to cover the initial viewport height */
+    min-height: 100vh;
+    
+    /* Apply the gradient using the background property */
+    background: linear-gradient(0deg,rgba(255, 15, 15, 1) 13%, rgba(235, 103, 38, 1) 33%, rgba(255, 188, 43, 1) 200%);
+    
+    /* Ensure the gradient doesn't repeat if content overflows */
+    background-repeat: no-repeat; 
+    
+    /* Optional: use background-attachment: fixed; if you want the background to stay fixed while scrolling */
+    background-attachment: fixed;
+}
+
+#myImage {
+    display: none; 
+}
+
+#myImage.visible {
+    display: block; 
+}
+
